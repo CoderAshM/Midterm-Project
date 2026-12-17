@@ -1082,7 +1082,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8236875002568923295, guid: 130c15688a452664d9d88b4f822ca944, type: 3}
       propertyPath: m_BodyType
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8989248877847704528, guid: 130c15688a452664d9d88b4f822ca944, type: 3}
       propertyPath: ShipDamage.Array.size
