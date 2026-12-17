@@ -1,2 +1,13 @@
 fileFormatVersion: 2
 guid: 1d08e60028a367b40a04e090afa9e356
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - RB: {instanceID: 0}
+  - asteroidScript: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -12,6 +12,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: Asteroid  Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 5107088574643228965, guid: e3b671704a21e8c458855065f2252aed, type: 3}
+      propertyPath: Speed
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5107088574643228965, guid: e3b671704a21e8c458855065f2252aed, type: 3}
+      propertyPath: RockHealth
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7657190653078834749, guid: e3b671704a21e8c458855065f2252aed, type: 3}
+      propertyPath: m_Simulated
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7994144610722482600, guid: e3b671704a21e8c458855065f2252aed, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.5
